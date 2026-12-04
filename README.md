@@ -1,6 +1,6 @@
 # OpenMio
 
-Open-source reconstruction of the Mio Client (Minecraft 1.21.1 Fabric utility mod) from its obfuscated jar — deobfuscated, decompiled, remapped to Yarn, and patched into a buildable Fabric Loom project.
+Open-source repository for the Mio Client (Minecraft 1.21.1 Fabric utility mod), structured as a buildable Fabric Loom project mapped to Yarn.
 
 ## Build
 
